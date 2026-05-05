@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Drink</title>
+
+<style>
+body {
+  margin:0;
+  font-family: Arial;
+  background:#111;
+  color:white;
+  text-align:center;
+}
+
+.box {
+  max-width:400px;
+  margin:60px auto;
+  padding:25px;
+  background:#1b1b1b;
+  border-radius:15px;
+  box-shadow:0 0 25px rgba(0,255,100,0.4);
+}
+
+h1 { color:#7CFF6B; }
+
+input {
+  width:100%;
+  padding:12px;
+  margin:8px 0;
+  border:none;
+  border-radius:6px;
+}
+
+button {
+  width:100%;
+  padding:14px;
+  background:#7CFF6B;
+  border:none;
+  border-radius:6px;
+  font-weight:bold;
+  cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+<h1>Free Drinks 🍸</h1>
+<p>Compila per ricevere il voucher gratuito</p>
+
+<form onsubmit="return fakeSubmit()">
+<input type="text" placeholder="Nome" required>
+<input type="text" placeholder="Cognome" required>
+<input type="email" placeholder="Email" required>
+<input type="tel" placeholder="Telefono" required>
+
+<button type="submit">Ricevi Voucher</button>
+</form>
+</div>
+
+<script>
+function fakeSubmit() {
+  alert("Voucher generato! Questa era una simulazione di cybersecurity.");
+  return false;
+}
+</script>
+
+</body>
+</html>
